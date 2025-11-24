@@ -1,0 +1,60 @@
+body{
+    background-color: powderblue;
+}
+header{
+    background-color: skyblue;
+}
+footer{
+    background-color: skyblue;
+}
+#blauw{
+    background-color: blue;
+    color:white;
+}
+#geel{
+    background-color: yellow;
+}
+#rood{
+    background-color: red;
+}
+#groen{
+    background-color: green;
+}
+#paars{
+    background-color: purple;
+    color:white;
+}
+#oranje{
+    background-color: orange;
+}
+#zwart{
+    background-color: black;
+    color:white;
+}
+#wit{
+    background-color: white;
+}
+#afb1{
+    background-color: beige;
+}
+#afb2{
+    background-color: lime;
+}
+#afb3{
+    background-color: slategrey;
+}
+#afb4{
+    background-color: crimson;
+}
+#afb5{
+    background-color: goldenrod;
+}
+#afb6{
+    background-color: gold;
+}
+#afb7{
+    background-color: magenta;
+}
+#afb8{
+    background-color: aqua;
+}
